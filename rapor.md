@@ -1,0 +1,7 @@
+# Proje Sonuç Raporu
+
+Bu projede oyuncu davranışlarını analiz ederek oyuncuların gelecek oturum sürelerini tahmin etmeye ve Rage-Quit yapabilecek oyuncuları belirlemeye çalıştım.
+İlk olarak veri setini inceledim ve veri içinde bulunan hileci oyuncuları tespit ederek veri setinden çıkardım. Daha sonra oyuncuların performansını daha iyi anlamak için KD_Ratio, Gold_Per_Minute ve oyun içi saatin sinüs-kosinüs dönüşümleri gibi yeni özellikler oluşturdum.
+Regresyon kısmında oyuncuların sonraki oturum süresini tahmin etmek için Linear Regression, Polynomial Regression, Ridge, Lasso ve ElasticNet modellerini kullandım. Modeller arasında en iyi sonucu Lasso modeli verdi. Lasso sonucunda oyuncunun mevcut oturum süresinin gelecek oturum süresini tahmin etmede en önemli özelliklerden biri olduğu görüldü.
+Sınıflandırma kısmında oyuncuların Rage-Quit davranışını tahmin etmek için Logistic Regression ve RBF Kernel SVM modellerini denedim. Logistic Regression modeli yaklaşık %97 doğruluk ile daha iyi sonuç verdi. SVM modeli ise yaklaşık %80 doğruluk ve %79 F1 skoru elde etti. Logistic Regression sonuçlarına bakıldığında Death_Count değerinin Rage-Quit tahmininde önemli bir değişken olduğu görüldü.
+Bu proje sayesinde oyuncu hareketlerinden yola çıkarak oyuncu davranışlarını tahmin etmek için makine öğrenmesi yöntemlerinin nasıl kullanılabileceğini deneyimledim. Elde edilen sonuçlarla oyunlarda oyuncu deneyimini iyileştirmek için veri analizinden yararlanılabileceğini gördüm.
